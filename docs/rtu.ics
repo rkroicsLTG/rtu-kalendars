@@ -1096,6 +1096,15 @@ LOCATION:Attālināti  - Teams
 DESCRIPTION:Pasniedzējs: A.Pacejs\nTelpa: Att. -Teams
 END:VEVENT
 BEGIN:VEVENT
+UID:1842796@nodarbibas.rtu.lv
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=Europe/Riga:20270111T181500
+DTEND;TZID=Europe/Riga:20270111T195000
+SUMMARY:Kons. Python programmēšana I
+LOCATION:Attālināti  - Teams
+DESCRIPTION:Pasniedzējs: S.Kodors\nTelpa: Att. -Teams
+END:VEVENT
+BEGIN:VEVENT
 UID:1788434@nodarbibas.rtu.lv
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=Europe/Riga:20270116T101500
@@ -1141,6 +1150,15 @@ LOCATION:Atbrīvošanas aleja 115 (008) - 114
 DESCRIPTION:Pasniedzējs: D.Kļaviņš\nTelpa: Atb. 115 (008)-114
 END:VEVENT
 BEGIN:VEVENT
+UID:1842797@nodarbibas.rtu.lv
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=Europe/Riga:20270117T101500
+DTEND;TZID=Europe/Riga:20270117T115000
+SUMMARY:Eksām. Python programmēšana I
+LOCATION:Attālināti  - Teams
+DESCRIPTION:Pasniedzējs: S.Kodors\nTelpa: Att. -Teams
+END:VEVENT
+BEGIN:VEVENT
 UID:1788593@nodarbibas.rtu.lv
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=Europe/Riga:20270123T101500
@@ -1169,5 +1187,14 @@ SUMMARY:Eksām. Tehniskā optika
 LOCATION:Atbrīvošanas aleja 115 (008) - 114
 DESCRIPTION:Pasniedzējs: D.Kļaviņš\, A.Pacejs\, E.Zaicevs\nTelpa: Atb. 
  115 (008)-114
+END:VEVENT
+BEGIN:VEVENT
+UID:1842856@nodarbibas.rtu.lv
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=Europe/Riga:20270123T163000
+DTEND;TZID=Europe/Riga:20270123T180500
+SUMMARY:Eksām. Kvantu mehānika un statiskā fizika
+LOCATION:Atbrīvošanas aleja 115 (008) - 118
+DESCRIPTION:Pasniedzējs: A.Martinovs\nTelpa: Atb. 115 (008)-118
 END:VEVENT
 END:VCALENDAR
