@@ -745,24 +745,6 @@ LOCATION:Atbrīvošanas aleja 115 - 121
 DESCRIPTION:Pasniedzējs: O.Vindača\, A.Zvaigzne\nTelpa: Atb. 115-121
 END:VEVENT
 BEGIN:VEVENT
-UID:1788390@nodarbibas.rtu.lv
-DTSTAMP:20260101T000000Z
-DTSTART;TZID=Europe/Riga:20261128T101500
-DTEND;TZID=Europe/Riga:20261128T115000
-SUMMARY:Lekc. Zinātniski pētnieciskā darba metodoloģija
-LOCATION:Attālināti  - Teams
-DESCRIPTION:Pasniedzējs: E.Teirumnieks\nTelpa: Att. -Teams
-END:VEVENT
-BEGIN:VEVENT
-UID:1788391@nodarbibas.rtu.lv
-DTSTAMP:20260101T000000Z
-DTSTART;TZID=Europe/Riga:20261128T123000
-DTEND;TZID=Europe/Riga:20261128T140500
-SUMMARY:Lekc. Zinātniski pētnieciskā darba metodoloģija
-LOCATION:Attālināti  - Teams
-DESCRIPTION:Pasniedzējs: E.Teirumnieks\nTelpa: Att. -Teams
-END:VEVENT
-BEGIN:VEVENT
 UID:1788424@nodarbibas.rtu.lv
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=Europe/Riga:20261128T143000
@@ -806,6 +788,15 @@ DTEND;TZID=Europe/Riga:20261129T160500
 SUMMARY:Lekc. Zinātniski pētnieciskā darba metodoloģija
 LOCATION:Attālināti  - Teams
 DESCRIPTION:Pasniedzējs: I.Kangro\nTelpa: Att. -Teams
+END:VEVENT
+BEGIN:VEVENT
+UID:1788391@nodarbibas.rtu.lv
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=Europe/Riga:20261201T181500
+DTEND;TZID=Europe/Riga:20261201T195000
+SUMMARY:Lekc. Zinātniski pētnieciskā darba metodoloģija
+LOCATION:Attālināti  - Teams
+DESCRIPTION:Pasniedzējs: E.Teirumnieks\nTelpa: Att. -Teams
 END:VEVENT
 BEGIN:VEVENT
 UID:1788443@nodarbibas.rtu.lv
@@ -923,6 +914,15 @@ DTEND;TZID=Europe/Riga:20261206T160500
 SUMMARY:Lekc. Cietvielu fizika
 LOCATION:Attālināti  - Teams
 DESCRIPTION:Pasniedzējs: A.Pacejs\nTelpa: Att. -Teams
+END:VEVENT
+BEGIN:VEVENT
+UID:1788390@nodarbibas.rtu.lv
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=Europe/Riga:20261208T181500
+DTEND;TZID=Europe/Riga:20261208T195000
+SUMMARY:Lekc. Zinātniski pētnieciskā darba metodoloģija
+LOCATION:Attālināti  - Teams
+DESCRIPTION:Pasniedzējs: E.Teirumnieks\nTelpa: Att. -Teams
 END:VEVENT
 BEGIN:VEVENT
 UID:1777850@nodarbibas.rtu.lv
