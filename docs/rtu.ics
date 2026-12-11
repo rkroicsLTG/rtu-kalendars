@@ -1168,6 +1168,15 @@ LOCATION:Attālināti  - Teams
 DESCRIPTION:Pasniedzējs: S.Kodors\nTelpa: Att. -Teams
 END:VEVENT
 BEGIN:VEVENT
+UID:1864793@nodarbibas.rtu.lv
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=Europe/Riga:20270117T130000
+DTEND;TZID=Europe/Riga:20270117T150000
+SUMMARY:Eksām. Zinātniski pētnieciskā darba metodoloģija
+LOCATION:Attālināti  - Teams
+DESCRIPTION:Pasniedzējs: E.Teirumnieks\nTelpa: Att. -Teams
+END:VEVENT
+BEGIN:VEVENT
 UID:1788593@nodarbibas.rtu.lv
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=Europe/Riga:20270123T101500
