@@ -1118,7 +1118,7 @@ UID:1788434@nodarbibas.rtu.lv
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=Europe/Riga:20270116T101500
 DTEND;TZID=Europe/Riga:20270116T115000
-SUMMARY:Lekc. Cietvielu fizika
+SUMMARY:Kons. Cietvielu fizika
 LOCATION:Atbrīvošanas aleja 115 (008) - 112
 DESCRIPTION:Pasniedzējs: A.Pacejs\nTelpa: Atb. 115 (008)-112
 END:VEVENT
@@ -1127,7 +1127,7 @@ UID:1788435@nodarbibas.rtu.lv
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=Europe/Riga:20270116T123000
 DTEND;TZID=Europe/Riga:20270116T140500
-SUMMARY:Lekc. Cietvielu fizika
+SUMMARY:Kons. Cietvielu fizika
 LOCATION:Atbrīvošanas aleja 115 (008) - 112
 DESCRIPTION:Pasniedzējs: A.Pacejs\nTelpa: Atb. 115 (008)-112
 END:VEVENT
@@ -1136,7 +1136,7 @@ UID:1788436@nodarbibas.rtu.lv
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=Europe/Riga:20270116T143000
 DTEND;TZID=Europe/Riga:20270116T160500
-SUMMARY:Lekc. Cietvielu fizika
+SUMMARY:Eksām. Cietvielu fizika
 LOCATION:Atbrīvošanas aleja 115 (008) - 112
 DESCRIPTION:Pasniedzējs: A.Pacejs\nTelpa: Atb. 115 (008)-112
 END:VEVENT
